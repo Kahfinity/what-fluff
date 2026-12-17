@@ -2,7 +2,7 @@
 
 The contest wants /output/entry.png at exactly 1024 x 1024 and at most 1 MiB
 (1,048,576 bytes), and its scorer accepts PNG or JPEG bytes. The master is a
-1254 x 1254 watercolour-texture PNG of about 3.2 MB, and even at 1024 px a
+1254 x 1254 watercolour-texture PNG of about 3 MB, and even at 1024 px a
 lossless PNG of that paper grain stays well over the cap. So this script:
 
 1. scales the master to 1024 x 1024 with a Lanczos filter,
